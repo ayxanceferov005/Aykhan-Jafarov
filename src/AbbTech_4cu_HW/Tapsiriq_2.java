@@ -17,7 +17,7 @@ public class Tapsiriq_2 {
         double illikFaiz = sc.nextDouble();
 
         System.out.println("Müddət: ");
-        double muddet = sc.nextDouble();
+        int muddet = sc.nextInt();
 
         double umumiFaiz = kreditMeblegi * (illikFaiz/100);
         double umumiOdenis = kreditMeblegi + umumiFaiz;
