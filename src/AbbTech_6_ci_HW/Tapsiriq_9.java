@@ -8,3 +8,5 @@ public class Tapsiriq_9 {
         // Sadə kalkulyator menyusu - Task 9
 
         //-----------------------------------
+    }
+}
